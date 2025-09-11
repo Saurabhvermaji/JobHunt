@@ -21,6 +21,7 @@ html {
     align-items: center;
     background-color: black;
     padding: 10px 15px;
+    border-bottom: 0.5px solid rgb(255, 255, 255);
 }
 
 #ss-nav-icons {
@@ -721,10 +722,6 @@ footer {
         font-size: 20px;
     }
 
-    .site-logo {
-        width: 130px;
-    }
-
     #sidebar-nav-links>a,
     .dropdown-toggle {
         font-size: 15px;
@@ -903,10 +900,6 @@ footer {
         width: 100%;
         padding: 0 35px;
         margin: 0;
-    }
-
-    .site-logo {
-        width: 150px;
     }
 
     #nav-links-box {
